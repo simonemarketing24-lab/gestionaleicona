@@ -1625,7 +1625,6 @@ function doLogin() {
   if (u === AUTH_USER && p === AUTH_PASS) {
     sessionStorage.setItem(SESSION_KEY, '1');
     document.getElementById('auth-screen').style.display = 'none';
-    init();
   } else {
     err.textContent = 'Credenziali non corrette. Riprova.';
     document.getElementById('auth-pass').value = '';
@@ -1635,7 +1634,6 @@ function doLogin() {
 function initAuth() {
   if (sessionStorage.getItem(SESSION_KEY) === '1') {
     document.getElementById('auth-screen').style.display = 'none';
-    init();
   }
   document.getElementById('auth-user').focus();
 }
